@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Enock Mutanga | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Typing Animation -->
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <h2 class="logo">ENOCK MUTANGA</h2>
+        <nav class="navbar">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Hi, I'm Enock Mutanga</h1>
+
+            <h2><span id="typing"></span></h2>
+
+            <p>
+                Passionate IT graduate specializing in web development,
+                WordPress, and digital solutions for tourism and business.
+            </p>
+
+            <!-- BUTTON FIXED -->
+            <a href="mailto:enockmutanga00@gmail.com" class="btn">Hire Me</a>
+
+            <div class="contact-mini">
+                <p>📞 +263 711 465 269</p>
+                <p>📞 +263 780 503 312</p>
+                <p>📧 enockmutanga00@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="hero-img">
+            <!-- 🔁 PLACE YOUR IMAGE HERE -->
+            <img src="your-image.jpg" alt="Profile Image">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            I am an IT graduate with strong skills in web development,
+            WordPress, and digital design. I am passionate about using
+            technology to promote tourism and business growth.
+        </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Tourism Website</h3>
+                <p>A modern tourism platform for showcasing destinations.</p>
+            </div>
+
+            <div class="card">
+                <h3>Smart Drug Trolley</h3>
+                <p>IoT-based hospital system for tracking medication.</p>
+            </div>
+
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>Personal website with modern UI and animations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+        <p>Email: enockmutanga00@gmail.com</p>
+        <p>Phone: +263 711 465 269</p>
+        <p>Phone: +263 780 503 312</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <h3>Enock Mutanga</h3>
+                <p>Building modern websites and digital experiences.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>📍 Harare, Zimbabwe</p>
+                <p>📞 +263 711 465 269</p>
+                <p>📧 enockmutanga00@gmail.com</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <div class="socials">
+                    <a href="https://www.linkedin.com/in/enockmutanga" target="_blank">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Enock Mutanga | All Rights Reserved</p>
+        </div>
+
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Typing animation
+        var typed = new Typed("#typing", {
+            strings: ["Web Developer", "WordPress Expert", "Tourism Tech Enthusiast"],
+            typeSpeed: 60,
+            backSpeed: 30,
+            loop: true
+        });
+
+        // Scroll animation
+        const elements = document.querySelectorAll(".section, .card");
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("show");
+                }
+            });
+        });
+
+        elements.forEach(el => {
+            el.classList.add("hidden");
+            observer.observe(el);
+        });
+    </script>
+
+</body>
+
+</html>
